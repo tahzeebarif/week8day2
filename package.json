@@ -1,0 +1,19 @@
+{
+  "name": "agents-intro",
+  "version": "1.0.0",
+  "description": "Multi-Agent CLI Assistant using OpenAI Agents SDK",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "hello": "node src/hello-world.js"
+  },
+  "keywords": ["agents", "openai", "agentic-ai"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@openai/agents": "^0.8.5",
+    "dotenv": "^17.4.2",
+    "openai": "^6.34.0"
+  }
+}
